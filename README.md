@@ -39,3 +39,8 @@ java -cp out Main
 **Madhu Rohini**
 
 GitHub: [rohinikoneti-maker](https://github.com/rohinikoneti-maker)
+
+
+## Application Output
+
+![Library Management System Output](library-management-output.png.png)
